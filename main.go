@@ -52,7 +52,7 @@ func main() {
 
 	slogOpts := &slog.HandlerOptions{
 		Level:       slog.LevelInfo,
-		ReplaceAttr: logger.ReplaceTimeAttr,
+		ReplaceAttr: logger.ReplaceAttr,
 	}
 	if debug {
 		slogOpts.Level = slog.Level(-logger.VDebug)
