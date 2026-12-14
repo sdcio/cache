@@ -4,14 +4,14 @@ go 1.25.0
 
 require (
 	github.com/dgraph-io/badger/v4 v4.9.2
-	github.com/go-logr/logr v1.4.3
+	github.com/go-logr/logr v1.4.4
 	github.com/golang/protobuf v1.5.4 // indirect
 	github.com/google/uuid v1.6.0
 	github.com/gorilla/mux v1.8.1
 	github.com/grpc-ecosystem/go-grpc-middleware v1.4.0
 	github.com/grpc-ecosystem/go-grpc-prometheus v1.2.0
 	github.com/prometheus/client_golang v1.23.2
-	github.com/sdcio/logger v0.0.3
+	github.com/sdcio/logger v0.0.4
 	github.com/spf13/pflag v1.0.10
 	google.golang.org/grpc v1.81.1
 	google.golang.org/protobuf v1.36.11
